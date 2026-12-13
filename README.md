@@ -1,6 +1,6 @@
 # Hello, there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" alt="Hello" />
 
-My name is Juan Mendoza and I'm an Audio Engineer from Colombia, based in Montreal, Canada.
+My name is Juan Mendoza and I'm an Audio Engineer from Colombia, based in Canada.
 
 ## &#128279; Links
 
